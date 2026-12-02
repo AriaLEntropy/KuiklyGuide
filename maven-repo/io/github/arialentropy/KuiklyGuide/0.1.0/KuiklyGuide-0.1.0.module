@@ -1,0 +1,330 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.arialentropy",
+    "module": "KuiklyGuide",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.arialentropy",
+          "module": "KuiklyGuideCore",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "KuiklyGuide-metadata-0.1.0.jar",
+          "url": "KuiklyGuide-0.1.0.jar",
+          "size": 7936,
+          "sha512": "2caf9fd08890927f9f7b8ec7a5147ee8b33f282f730e912fe2332a2b064bd01eee6bbfff671a3051f211051578949c72badb1f8a9d5aa5422a8826f3d1c918a6",
+          "sha256": "77f668d3bccff18a5f8308ea17757f07393bf681b132f0c6c504580df6e168d8",
+          "sha1": "0e7ef525cc6dcbaf86b48dbf949ee000924a8997",
+          "md5": "e245e49829e96bb450071a0b55e0a1a0"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "KuiklyGuide-kotlin-0.1.0-sources.jar",
+          "url": "KuiklyGuide-0.1.0-sources.jar",
+          "size": 10805,
+          "sha512": "43b2b80dbc2c01f1e0c019d4ab19a83c7477afdbd41c00a8ac2cfcb857703d0757940d4a9c29aa4b92cb44b951f7168430609754defa5c56e0d91a222831d5f7",
+          "sha256": "d97f031826dbab8eb73c9dd9f7a9b216fcec23acfd117507fc6d4e352088c673",
+          "sha1": "e3e947c16fd90ea642249d21a2c1859936633a5e",
+          "md5": "ac31feeab74e9310b29f08120cf4f721"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-android/0.1.0/KuiklyGuide-android-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-android",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-android/0.1.0/KuiklyGuide-android-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-android",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-android/0.1.0/KuiklyGuide-android-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-android",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iosarm64/0.1.0/KuiklyGuide-iosarm64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iosarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iosarm64/0.1.0/KuiklyGuide-iosarm64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iosarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iosarm64/0.1.0/KuiklyGuide-iosarm64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iosarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iossimulatorarm64/0.1.0/KuiklyGuide-iossimulatorarm64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iossimulatorarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iossimulatorarm64/0.1.0/KuiklyGuide-iossimulatorarm64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iossimulatorarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iossimulatorarm64/0.1.0/KuiklyGuide-iossimulatorarm64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iossimulatorarm64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iosx64/0.1.0/KuiklyGuide-iosx64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iosx64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iosx64/0.1.0/KuiklyGuide-iosx64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iosx64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-iosx64/0.1.0/KuiklyGuide-iosx64-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-iosx64",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-js/0.1.0/KuiklyGuide-js-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-js",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-js/0.1.0/KuiklyGuide-js-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-js",
+        "version": "0.1.0"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../KuiklyGuide-js/0.1.0/KuiklyGuide-js-0.1.0.module",
+        "group": "io.github.arialentropy",
+        "module": "KuiklyGuide-js",
+        "version": "0.1.0"
+      }
+    }
+  ]
+}

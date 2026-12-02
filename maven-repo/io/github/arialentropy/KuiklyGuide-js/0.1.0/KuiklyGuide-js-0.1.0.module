@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../KuiklyGuide/0.1.0/KuiklyGuide-0.1.0.module",
+    "group": "io.github.arialentropy",
+    "module": "KuiklyGuide",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "io.github.arialentropy",
+          "module": "KuiklyGuideCore",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "KuiklyGuide-js-0.1.0.klib",
+          "url": "KuiklyGuide-js-0.1.0.klib",
+          "size": 79057,
+          "sha512": "2f2fa216ed5669e5b5b9221d82436cef60ab5a79986bec97698b4968875eb01585f8893b347a2fdf6650e7384335a86184c20f5d54d716366f1502c65118a868",
+          "sha256": "b2eeede9568b1a5e63fba4272d01a8156dea05745126ce5e6f111ede8ab431cd",
+          "sha1": "310f5a03fd7e63d25b20d7f94b19a267ac348e65",
+          "md5": "0a6d4e39a7b93090088d4749fb22c936"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.1.21"
+          }
+        },
+        {
+          "group": "io.github.arialentropy",
+          "module": "KuiklyGuideCore",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "KuiklyGuide-js-0.1.0.klib",
+          "url": "KuiklyGuide-js-0.1.0.klib",
+          "size": 79057,
+          "sha512": "2f2fa216ed5669e5b5b9221d82436cef60ab5a79986bec97698b4968875eb01585f8893b347a2fdf6650e7384335a86184c20f5d54d716366f1502c65118a868",
+          "sha256": "b2eeede9568b1a5e63fba4272d01a8156dea05745126ce5e6f111ede8ab431cd",
+          "sha1": "310f5a03fd7e63d25b20d7f94b19a267ac348e65",
+          "md5": "0a6d4e39a7b93090088d4749fb22c936"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "KuiklyGuide-js-0.1.0-sources.jar",
+          "url": "KuiklyGuide-js-0.1.0-sources.jar",
+          "size": 10805,
+          "sha512": "43b2b80dbc2c01f1e0c019d4ab19a83c7477afdbd41c00a8ac2cfcb857703d0757940d4a9c29aa4b92cb44b951f7168430609754defa5c56e0d91a222831d5f7",
+          "sha256": "d97f031826dbab8eb73c9dd9f7a9b216fcec23acfd117507fc6d4e352088c673",
+          "sha1": "e3e947c16fd90ea642249d21a2c1859936633a5e",
+          "md5": "ac31feeab74e9310b29f08120cf4f721"
+        }
+      ]
+    }
+  ]
+}

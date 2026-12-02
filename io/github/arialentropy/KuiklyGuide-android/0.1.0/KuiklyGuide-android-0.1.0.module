@@ -1,0 +1,142 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../KuiklyGuide/0.1.0/KuiklyGuide-0.1.0.module",
+    "group": "io.github.arialentropy",
+    "module": "KuiklyGuide",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.arialentropy",
+          "module": "KuiklyGuideCore",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "KuiklyGuide-release.aar",
+          "url": "KuiklyGuide-android-0.1.0.aar",
+          "size": 50564,
+          "sha512": "b9fa1841b17e0fd65ae494f95efec8ebc7f533935004207724df8819037fabcb10765d7d4a28fe5fec31f3817813c8e20e31aac563db08a6dc5526ea3b98d77b",
+          "sha256": "f4a098bf0b13891dcb7c304c2a1f5415cf9a71185ef37460a8c3f74fa266a1b4",
+          "sha1": "ebaa73acd78db8a1a5d31be2d08b2621af078378",
+          "md5": "894574df0fec64ac04462ae15866b747"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.arialentropy",
+          "module": "KuiklyGuideCore",
+          "version": {
+            "requires": "0.1.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "KuiklyGuide-release.aar",
+          "url": "KuiklyGuide-android-0.1.0.aar",
+          "size": 50564,
+          "sha512": "b9fa1841b17e0fd65ae494f95efec8ebc7f533935004207724df8819037fabcb10765d7d4a28fe5fec31f3817813c8e20e31aac563db08a6dc5526ea3b98d77b",
+          "sha256": "f4a098bf0b13891dcb7c304c2a1f5415cf9a71185ef37460a8c3f74fa266a1b4",
+          "sha1": "ebaa73acd78db8a1a5d31be2d08b2621af078378",
+          "md5": "894574df0fec64ac04462ae15866b747"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "KuiklyGuide-android-0.1.0-sources.jar",
+          "url": "KuiklyGuide-android-0.1.0-sources.jar",
+          "size": 10805,
+          "sha512": "43b2b80dbc2c01f1e0c019d4ab19a83c7477afdbd41c00a8ac2cfcb857703d0757940d4a9c29aa4b92cb44b951f7168430609754defa5c56e0d91a222831d5f7",
+          "sha256": "d97f031826dbab8eb73c9dd9f7a9b216fcec23acfd117507fc6d4e352088c673",
+          "sha1": "e3e947c16fd90ea642249d21a2c1859936633a5e",
+          "md5": "ac31feeab74e9310b29f08120cf4f721"
+        }
+      ]
+    }
+  ]
+}
